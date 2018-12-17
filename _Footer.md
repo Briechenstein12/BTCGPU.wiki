@@ -40,5 +40,5 @@ alert(“Sample footer callback”);
 }a
 
 
-https://github.com/ozoneplatform/owf-framework.wiki.git
+
 Copyright© 2018 -2045 Briechenstein12/BTCGPU Project.
