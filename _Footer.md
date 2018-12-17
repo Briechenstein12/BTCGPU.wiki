@@ -40,5 +40,6 @@ alert(“Sample footer callback”);
 }a
 
 
+https://github.com/Briechenstein12/BTCGPU/wiki
 
 Copyright© 2018 -2045 Briechenstein12/BTCGPU Project.
