@@ -51,6 +51,14 @@ Usage
 Command line modifiers
 Default mode (enquire)
 
-https://github.com/briechenstein12/BTCGPU/github-wiki-sidebar.wiki.git
+
+
+
+
+
+
+https://github.com/Briechenstein12/BTCGPU/wiki-sidebar.wiki.git
+
+
 Copyright© 2018-2045 Briechenstein12/BTCGPU Project. All Rights Reserved.
 Press h to open a hovercard with more details.
